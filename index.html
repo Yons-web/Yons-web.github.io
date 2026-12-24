@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yon Studio — 24h Web Builds, Automation &amp; Bug Fixes</title>
+  <meta name="description" content="Fast, clean landing pages, Python/Node automation scripts, and bug fixes delivered in 24–48 hours. Pay via USDC/SOL or bank transfer." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="#top">Yon<span>.</span>dev</a>
+      <nav aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#demo">Live Demo</a>
+        <a href="#estimate">Scope Estimator</a>
+        <a href="#contact" class="nav-cta">Book a Build</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Available Today · Crypto (USDC / SOL) or Bank Transfer</p>
+          <h1>Working websites, scripts, and bug fixes shipped in 24 hours.</h1>
+          <p class="lead">
+            Skip slow agencies. Get clean, responsive frontends, custom automation scripts,
+            and API/UI fixes built fast with readable source code you own 100%.
+          </p>
+          <div class="hero-actions">
+            <a href="#estimate" class="btn btn-primary">Calculate Fixed Price</a>
+            <a href="#demo" class="btn btn-secondary">Test Live Code Demo</a>
+          </div>
+          <ul class="trust-points">
+            <li>Zero upfront platform lock-in — full source code delivered</li>
+            <li>Interactive preview before final payment</li>
+            <li>Direct email turnaround: <button type="button" class="inline-copy" data-copy="yon.bcr@proton.me">yon.bcr@proton.me</button></li>
+          </ul>
+        </div>
+        <aside class="hero-card" aria-label="Quick turnaround summary">
+          <h2>Fast-Track Delivery</h2>
+          <dl class="metrics">
+            <div>
+              <dt>Landing Page / Portfolio</dt>
+              <dd>24h · from $50</dd>
+            </div>
+            <div>
+              <dt>Automation / Scraper Script</dt>
+              <dd>24–48h · from $45</dd>
+            </div>
+            <div>
+              <dt>Bug Fix / API Integration</dt>
+              <dd>Same day · from $30</dd>
+            </div>
+            <div>
+              <dt>Accepted Payments</dt>
+              <dd>USDC, SOL, ETH, Bank / Transfer</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2>Focused deliverables built for speed and clarity</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <span class="tag">24-Hour Build</span>
+            <h3>Conversion Landing Pages</h3>
+            <p>
+              Mobile-first HTML/CSS/JS or React/Next.js pages for startups, local services,
+              and product launches. Lightweight, accessible, and ready for free hosting.
+            </p>
+            <ul>
+              <li>Responsive desktop &amp; mobile layout</li>
+              <li>Contact/lead capture &amp; SEO metadata</li>
+              <li>GitHub Pages / Cloudflare Pages ready</li>
+            </ul>
+            <p class="price">Starting at $50</p>
+          </article>
+
+          <article class="card">
+            <span class="tag">Python / Node.js</span>
+            <h3>Automation &amp; Data Scripts</h3>
+            <p>
+              Eliminate repetitive manual tasks with clean CLI scripts, CSV/JSON pipelines,
+              API syncs, price/availability monitors, or Discord/Telegram bots.
+            </p>
+            <ul>
+              <li>Clear setup README &amp; environment config</li>
+              <li>Error handling &amp; retry logic included</li>
+              <li>Runs locally or on low-cost serverless</li>
+            </ul>
+            <p class="price">Starting at $45</p>
+          </article>
+
+          <article class="card">
+            <span class="tag">Same-Day Fix</span>
+            <h3>Bug Fixes &amp; Frontend Polish</h3>
+            <p>
+              Broken mobile layouts, failing API requests, slow pages, or messy CSS/JS?
+              Send the repo or URL and get a clean, tested patch fast.
+            </p>
+            <ul>
+              <li>Layout overflow &amp; responsiveness fixes</li>
+              <li>Form validation &amp; REST API wiring</li>
+              <li>Clean diff you can review line-by-line</li>
+            </ul>
+            <p class="price">Starting at $30</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Live Proof of Work</p>
+          <h2>Interactive JSON &amp; Webhook Payload Inspector</h2>
+          <p class="section-sub">
+            A real client-side developer utility built in vanilla JavaScript — zero external libraries.
+            Paste any JSON payload to validate syntax, inspect nesting depth, and generate a typed TypeScript interface.
+          </p>
+        </div>
+
+        <div class="demo-grid">
+          <div class="panel">
+            <div class="panel-bar">
+              <label for="json-input">Input JSON</label>
+              <div class="panel-actions">
+                <button type="button" id="load-sample-btn" class="btn-mini">Load Sample</button>
+                <button type="button" id="format-json-btn" class="btn-mini">Format</button>
+              </div>
+            </div>
+            <textarea id="json-input" spellcheck="false" rows="12" aria-label="JSON input editor"></textarea>
+            <p id="json-status" class="status-line" role="status"></p>
+          </div>
+
+          <div class="panel">
+            <div class="panel-bar">
+              <span>Generated TypeScript Interface</span>
+              <button type="button" id="copy-ts-btn" class="btn-mini">Copy TS</button>
+            </div>
+            <pre id="ts-output" class="code-box" aria-live="polite"></pre>
+            <div id="json-stats" class="stats-row"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="estimate" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Transparent Pricing</p>
+          <h2>Instant Scope &amp; Quote Estimator</h2>
+        </div>
+
+        <form id="quote-form" class="quote-box">
+          <div class="quote-controls">
+            <label class="field">
+              <span>Project Type</span>
+              <select id="service-type" name="serviceType">
+                <option value="landing">Landing Page / Portfolio ($50 base)</option>
+                <option value="script">Automation / Data Script ($45 base)</option>
+                <option value="bugfix">Bug Fix / UI Polish ($30 base)</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Turnaround Speed</span>
+              <select id="speed-tier" name="speedTier">
+                <option value="standard">Standard (48 hours · +$0)</option>
+                <option value="rush">Priority Rush (24 hours · +$20)</option>
+              </select>
+            </label>
+
+            <fieldset class="addons">
+              <legend>Optional Add-ons</legend>
+              <label class="check-row">
+                <input type="checkbox" value="15" data-label="Deployment setup (GitHub / Cloudflare Pages)" />
+                <span>Deployment setup (+$15)</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" value="20" data-label="Custom API / webhook integration" />
+                <span>Custom API / webhook integration (+$20)</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" value="15" data-label="Contact form / interactive calculator" />
+                <span>Interactive form / calculator (+$15)</span>
+              </label>
+            </fieldset>
+          </div>
+
+          <div class="quote-summary">
+            <p class="quote-label">Estimated Fixed Total</p>
+            <p id="quote-total" class="quote-price">$50</p>
+            <p id="quote-eta" class="quote-eta">Estimated delivery: 48 hours</p>
+            <textarea id="quote-brief" rows="5" readonly aria-label="Generated project inquiry summary"></textarea>
+            <div class="quote-actions">
+              <button type="button" id="copy-brief-btn" class="btn btn-primary">Copy Brief</button>
+              <a id="mailto-btn" class="btn btn-secondary" href="mailto:yon.bcr@proton.me?subject=Project%20Inquiry">Send via Email</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow">Start Today</p>
+          <h2>Need something built or fixed?</h2>
+          <p class="lead">
+            Email your requirements or link to your repository/site. You get a clear scope,
+            fixed price, and fast first draft before final settlement.
+          </p>
+        </div>
+        <div class="contact-card">
+          <p><strong>Email:</strong> <a href="mailto:yon.bcr@proton.me">yon.bcr@proton.me</a></p>
+          <p><strong>Crypto:</strong> USDC / SOL / ETH (wallet provided on confirmation)</p>
+          <p><strong>Fiat:</strong> Bank transfer / invoice on approval</p>
+          <button type="button" class="btn btn-primary full-width" data-copy="yon.bcr@proton.me">Copy Email Address</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>Yon.dev — Independent Software &amp; Automation Studio</p>
+      <p><a href="mailto:yon.bcr@proton.me">yon.bcr@proton.me</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
